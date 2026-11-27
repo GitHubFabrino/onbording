@@ -1,0 +1,240 @@
+h1. Account & Workstation Initialization Procedure
+
+{toc:maxLevel=3}
+
+----
+
+h2. 1. Account Initialization
+
+You *must* change your password before starting this procedure. The person who requested your account received your *Digital Personal Identifier (IPN)* and your *temporary password* (for example, by email).
+
+h3. 1.1. Log in to PUMMP
+
+On a colleague's PC, log in to *PUMMP* (_intranet password management application_) with your IPN and your temporary password.
+
+{note}*If the password does not work, contact IT support at 01 76 88 88 88 (option 1).*{note}
+
+!01_pummp_login.png|border=1!
+
+h3. 1.2. Secret Question
+
+The first time you log in, you must set up your secret question. You will use it to reset your password if you forget it.
+
+{tip}Choose a question whose *answer cannot change*. For example, your favorite dish, film or book may change over time. The name of your first pet or your city of birth will not.{tip}
+
+!02_secret_question.png|border=1!
+
+h3. 1.3. Change Your Password
+
+Go to the *Password change* tab (_Changement du mot de passe_) to change your password.
+
+You must follow the password format rules shown on the right of the window:
+
+* Your password must contain *12 to 20 characters* (spaces are not allowed)
+* It must contain all 3 of the following character types:
+** Uppercase (A-Z)
+** Lowercase (a-z)
+** Digit (0-9)
+* No more than 2 identical consecutive characters
+* No more than one pair of identical characters
+* At least 2 alphabetic characters (a-z or A-Z)
+* At least 2 non-alphabetic characters (0-9)
+* No forbidden words
+* No special characters
+* Not only digits in the first 8 characters
+* At least 2 characters different from the previous password
+* The new password must be different from your last 5 passwords
+
+{warning}You are responsible for setting a complex password that is as different as possible from your previous passwords. Simple and incremental passwords are a security weakness in Renault information systems.{warning}
+
+!03_password_change_rules.png|border=1!
+
+h3. 1.4. Password Synchronization
+
+Go to the *Password status* tab (_Statut du mot de passe_), then click *Restart ARCA password synchronization* (_Relancer la synchronisation du mot de passe ARCA_). This makes all the applications you have access to available.
+
+!04_password_sync_status.png|border=1!
+
+----
+
+h2. 2. Workstation Initialization
+
+The first time you start your workstation, you reach its configuration process.
+
+{warning}While you follow this process, you *must*:
+* Keep your workstation *plugged into mains power*.
+* *Never close the lid*.{warning}
+
+This configuration step takes about *1 hour*.
+
+h3. 2.1. Language & Region
+
+Select *Français* in the list and click *Yes* or *Continue in English*.
+
+!05_language_selection.png|border=1!
+
+Select *France* as the country.
+
+!06_country_selection.png|border=1!
+
+Select the keyboard layout you want. You can add another keyboard layout or skip this by clicking *Skip*.
+
+!07_keyboard_layout.png|border=1!
+
+{tip}It is normal for the configuration menus to be in English. The workstation will be in French once the configuration is complete.{tip}
+
+h3. 2.2. Network Connection
+
+You will be asked to connect to a Wi-Fi network.
+
+* (/) *Outside a Renault site:* connect to a secure internet access point (for example, your home internet box).
+* (/) *From a Mobilize site:* connect to the company Wi-Fi network (*WINET*).
+
+Click *Connect* to select the Wi-Fi network. For the *WINET* network, enter {{corp\ipn}} and the password you created at the beginning of this procedure, then click *OK*.
+
+!08_wifi_network.png|border=1!
+
+When the message starting with *Continue connecting?* appears, click *Connect*, then *Next*.
+
+Your PC will restart to install an update.
+
+h3. 2.3. Enrollment & MFA
+
+Once your workstation has restarted, enter your professional email address, then click *Next*.
+
+!09_work_account_signin.png|border=1!
+
+{tip}*Professional email format:*
+* If your IPN *starts with an "i"*: {{firstname.lastname@mobilize-fs.com}}
+* If your IPN *does not start with an "i"*: {{firstname.lastname-extern@mobilize-fs.com}}{tip}
+
+Click *Next*, enter your *ARCA password* and click *Sign in*.
+
+!10_password_signin.png|border=1!
+
+A new window asks you to sign in with *Multi-Factor Authentication (MFA)*.
+
+# If you do not have it yet, download *Microsoft Authenticator* on your phone (_personal or professional_).
+# Open the app and tap the *+* in the top-right corner to add a *Work or school account*.
+# Choose *Scan a QR code*, then scan the QR code shown on the PC screen with your phone.
+# Once the QR code is scanned, the app on your phone asks you to enter the number shown on the PC screen.
+
+{info}If your phone asks for an unlock code, it is your phone's own unlock code.{info}
+
+!11_approve_signin_mfa.png|border=1!
+
+h3. 2.4. Workstation Finalization
+
+After loading, a window shows the different configuration steps of your workstation. Expect to wait *about 1 hour on average* from this point.
+
+!12_setting_up_work.png|border=1!
+
+{note}If your *screen goes black* during this step, a video driver was not installed correctly. Hold the power button down for 5 seconds, then turn your PC back on. The configuration will resume where it stopped.{note}
+
+If you need to authenticate again during the procedure, use *your professional email address* and your *ARCA password*. Fill in the fields as shown on the screen below and confirm.
+
+!13_other_user_login.png|border=1!
+
+The PC configuration resumes for about 5 minutes, then finishes.
+
+h3. 2.5. Sign-in Methods
+
+The last step is to configure *Windows Hello*. Click *OK* to start the configuration.
+
+!14_windows_hello.png|border=1!
+
+h4. 2.5.1. Facial Recognition & Fingerprint
+
+Depending on your PC model, you may first be offered one or two biometric sign-in methods.
+
+{warning}Configuring and using these methods is optional, and their use is *not recommended*.{warning}
+
+Click *Skip for now* in the bottom-right corner.
+
+!15_face_recognition_skip.png|border=1!
+
+You must confirm your identity one last time with *Microsoft Authenticator*.
+
+h4. 2.5.2. PIN Code
+
+Set your Windows Hello PIN with *at least 6 digits*, then click *OK*.
+
+!16_pin_setup.png|border=1!
+
+{warning}Configuring this method is mandatory, but its use is *not recommended*.{warning}
+
+----
+
+h2. 3. Sign-in & First Steps
+
+On the sign-in screen, Windows asks for your PIN by default. Click *Sign-in options* and then click the *key icon*.
+
+!17_key_icon.png|border=1!
+
+To make the password your default sign-in method, you will need to do this for your *next 5 sign-ins*.
+
+Signing in with your *ARCA password is the only method that ensures your standard and business applications work correctly*.
+
+{warning}Using other methods (facial recognition, fingerprint and PIN) may cause *application malfunctions* and changes to OneDrive settings that can lead to *data loss*.{warning}
+
+h3. 3.1. Company Portal
+
+Type *Portail d'entreprise* (Company Portal) in the Windows search bar.
+
+!18_windows_search_bar.png|border=1!
+
+Go to *Settings* (_Paramètres_), then click *Sync* (_Synchroniser_).
+
+!19_company_portal_sync.png|border=1!
+
+{warning}After clicking *Sync*, *do not restart the workstation for 30 minutes* (even if a notification asks you to).{warning}
+
+{tip}The *Company Portal* shows the applications linked to your account. If needed, you can force their installation from the *Downloads and updates* menu (_Téléchargement et mises à jour_).{tip}
+
+h3. 3.2. Updates / Windows Update
+
+Type *Mise à jour* (Update) in the Windows search bar and click *Check for updates* (_Vérifier les mises à jour_).
+
+Click *Check for updates* (_Rechercher des mises à jour_) even if the screen says *You're up to date* (_Vous êtes à jour_).
+
+!20_windows_update.png|border=1!
+
+Restart the computer every time it asks you to. This may unlock some of your access to your tools.
+
+h3. 3.3. OneDrive Configuration
+
+OneDrive synchronization must be configured the first time you sign in to the workstation, so that your documents are synchronized on your workstation and in the cloud.
+
+The three synchronized folders are: *Desktop*, *Documents*, *Pictures* (_Bureau, Documents, Images_).
+
+# Right-click the *blue cloud icon* in the taskbar, then click *Settings* (_Paramètres_).
+# Click *Manage backup* (_Gérer la sauvegarde_).
+# Make sure all *3 toggles are turned on*, then click *Save changes* (_Enregistrer les modifications_).
+
+!21_onedrive_tray_icon.png|border=1!
+!22_onedrive_manage_backup.png|border=1!
+!23_onedrive_backup_folders.png|border=1!
+
+{tip}*OneDrive* synchronizes the documents on your workstation so you can find them in your *"Alliance"* folder (_in the cloud_) when you sign in on another workstation. Check your backup settings regularly, because *each user is responsible for their own data*.{tip}
+
+----
+
+h2. 4. Additional Information on the IT Environment
+
+An onboarding guide for new employees is available on the intranet.
+
+# In your web browser, on the *Déclic* home page, click *See all apps* (_Voir toutes les apps_).
+# In the search bar, type *2 min*. \\ !25_declic_search_bar.png|border=1!
+# Scroll down the list a little: the application icon appears in *light blue* (_2 min – New..._). \\ !26_2min_app_icon.png|border=1!
+
+!24_declic_see_all_apps.png|border=1!
+
+----
+
+h2. 5. Contact & End-of-Procedure Instructions
+
+{panel:title=(!) Need help?|borderStyle=solid}
+If you have a problem, *call the Helpdesk at 01 76 88 88 88* before going to the local IT office.
+{panel}
+
+*Please return this procedure to us when you have finished!*
